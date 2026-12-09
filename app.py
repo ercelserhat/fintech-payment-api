@@ -9,7 +9,7 @@ def validate_currency(currency):
 	return currency in supported
 
 def process_payment(amount):
-	return f"Paid: {amount}"
+	return f"Paid: {amount * 1.20} (incl. VAT)"
 
 def refund_payment(amount):
 	return f"Refunded: {amount}"
