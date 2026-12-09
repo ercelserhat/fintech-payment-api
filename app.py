@@ -1,5 +1,5 @@
 # Fintech Payment Service
-VERSION = "0.1.0"
+VERSION = "0.2.0"
 
 def connect_bank():
 	return "Bank connection ready"
