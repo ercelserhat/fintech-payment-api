@@ -10,3 +10,6 @@ def validate_currency(currency):
 
 def process_payment(amount):
 	return f"Paid: {amount}"
+
+def refund_payment(amount):
+	return f"Refunded: {amount}"
