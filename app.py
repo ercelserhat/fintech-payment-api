@@ -13,3 +13,6 @@ def process_payment(amount):
 
 def refund_payment(amount):
 	return f"Refunded: {amount}"
+
+def health_check():
+	return "OK"
