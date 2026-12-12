@@ -1,3 +1,4 @@
+from config import ENABLE_INSTANT_REFUND
 # Fintech Payment Service
 VERSION = "0.2.0"
 
@@ -12,6 +13,8 @@ def process_payment(amount):
 	return f"Paid: {amount * 1.20} TRY (incl. VAT)"
 
 def refund_payment(amount):
+	if ENABLE_INSTANT_REFUND:
+		return f"Instant Refunded: {amount}"
 	return f"Refunded: {amount}"
 
 def health_check():
