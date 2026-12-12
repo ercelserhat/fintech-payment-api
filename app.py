@@ -13,6 +13,8 @@ def process_payment(amount):
 	return f"Paid: {amount * 1.20} TRY (incl. VAT)"
 
 def refund_payment(amount):
+	if amount <= 0:
+		raise ValueError("Iade tutari pozitif olmalidir.")
 	if ENABLE_INSTANT_REFUND:
 		return f"Instant Refunded: {amount}"
 	return f"Refunded: {amount}"
