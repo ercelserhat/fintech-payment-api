@@ -21,3 +21,6 @@ def refund_payment(amount):
 
 def health_check():
 	return "OK"
+
+def convert_to_usd(amount_try):
+	return round(amount_try / 35.0, 2)
