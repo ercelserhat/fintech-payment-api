@@ -1,0 +1,25 @@
+   name: Fintech CI Quality Gate
+
+   on:
+     pull_request:
+       branches: [main]
+     push:
+       branches: [main]
+
+   jobs:
+     unit-tests:
+       name: Python Unit Tests & Debug Check
+       runs-on: ubuntu-latest
+       steps:
+         - name: Checkout repository
+           uses: actions/checkout@v4
+
+         - name: Check for leftover DEBUG statements
+           run: |
+             if grep -rn "DEBUG:" *.py; then
+               echo "HATA: Unutulmus DEBUG satiri bulundu!"
+               exit 1
+             fi
+
+         - name: Run Python unit tests
+           run: python3 -m unittest -v
