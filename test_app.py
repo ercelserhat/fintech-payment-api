@@ -12,7 +12,7 @@ class TestFintechPayment(unittest.TestCase):
 
     def test_health_check(self):
         # CI Pipeline testini gormek icin kasitli hatali beklenti:
-        self.assertEqual(health_check(), "HATALI_BEKLENTI")
+        self.assertEqual(health_check(), "OK")
 
 if __name__ == "__main__":
     unittest.main()
